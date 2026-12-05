@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Jarvis",
+    "slug": "jarvis",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#01060d",
+    "android": {
+      "package": "com.jarvis.assistente",
+      "permissions": ["INTERNET", "RECORD_AUDIO"]
+    },
+    "plugins": [
+      ["expo-speech-recognition", {
+        "microphonePermission": "O Jarvis precisa do microfone para ouvir você.",
+        "speechRecognitionPermission": "O Jarvis precisa reconhecer a sua voz."
+      }]
+    ]
+  }
+}

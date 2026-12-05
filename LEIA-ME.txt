@@ -1,0 +1,18 @@
+JARVIS - aplicativo Android
+
+COMO GERAR O APK (sem instalar nada no computador):
+1. Crie uma conta grátis em github.com e um repositório novo (pode ser privado).
+2. Envie TODOS os arquivos desta pasta para ele (inclusive a pasta .github).
+3. Abra a aba "Actions". O "Gerar APK do Jarvis" roda sozinho (uns 10 minutos).
+4. Quando terminar, abra a execução e baixe "Jarvis-APK" no fim da página.
+5. Descompacte, instale o app-release.apk no celular (permita instalar de fontes desconhecidas).
+
+PRIMEIRO USO:
+Abra o Jarvis, digite o CÓDIGO DE ACESSO (o mesmo CODIGO_ACESSO do seu Netlify) e toque em FECHAR.
+As chaves das IAs e das vozes continuam no Netlify, não dentro do app.
+
+O QUE ELE FAZ:
+- Conversa por texto ou voz (botão de ondas), responde falando.
+- Abre WhatsApp, liga, manda e-mail, abre mapa, YouTube, Google e sites.
+- Guarda notas ("anota que...") e lê quando você diz "minhas notas".
+- Se a voz do ElevenLabs/Fish falhar, usa a voz do próprio celular.
